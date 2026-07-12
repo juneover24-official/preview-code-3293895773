@@ -1,7 +1,7 @@
 {
   "qq_number": "3293895773",
   "group_number": "1081045022",
-  "updated_at": "2026-04-23T15:52:37.739356",
+  "updated_at": "2026-07-12T06:39:55+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -44,12 +44,6 @@
       "file": "一见钟情的原因_苹果彩.bdi",
       "thumb": "一见钟情的原因_苹果彩.bdi_py_26_light_thumb.png",
       "full": "一见钟情的原因_苹果彩.bdi_py_26_light.png"
-    },
-    {
-      "name": "乐妍底包",
-      "file": "苹果淡淡心守护_灰彩.bdi",
-      "thumb": "苹果淡淡心守护_灰彩.bdi_py_26_light_thumb.png",
-      "full": "苹果淡淡心守护_灰彩.bdi_py_26_light.png"
     },
     {
       "name": "乐妍底包",
@@ -122,6 +116,12 @@
       "file": "Nekobiyor_安卓融.bds",
       "thumb": "Nekobiyor_安卓融.bds_py_26_light_thumb.png",
       "full": "Nekobiyor_安卓融.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "苹果淡淡心守护_灰彩.bdi",
+      "thumb": "苹果淡淡心守护_灰彩.bdi_py_26_light_thumb.png",
+      "full": "苹果淡淡心守护_灰彩.bdi_py_26_light_thumb.png"
     }
   ]
 }
