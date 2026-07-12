@@ -1,7 +1,7 @@
 {
   "qq_number": "3293895773",
   "group_number": "1081045022",
-  "updated_at": "2026-07-12T06:41:05+00:00",
+  "updated_at": "2026-07-12T06:42:13+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -14,12 +14,6 @@
       "file": "人生大失败的说_苹果彩.bdi",
       "thumb": "人生大失败的说_苹果彩.bdi_py_26_light_thumb.png",
       "full": "人生大失败的说_苹果彩.bdi_py_26_light.png"
-    },
-    {
-      "name": "乐妍贴纸底包1",
-      "file": "一见钟情的原因_苹果融.bdi",
-      "thumb": "一见钟情的原因_苹果融.bdi_py_26_light_thumb.png",
-      "full": "一见钟情的原因_苹果融.bdi_py_26_light.png"
     },
     {
       "name": "乐妍底包",
@@ -128,6 +122,12 @@
       "file": "歯磨き計画_ios融.bdi",
       "thumb": "歯磨き計画_ios融.bdi_py_26_light_thumb.png",
       "full": "歯磨き計画_ios融.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "一见钟情的原因_苹果融.bdi",
+      "thumb": "一见钟情的原因_苹果融.bdi_py_26_light_thumb.png",
+      "full": "一见钟情的原因_苹果融.bdi_py_26_light_thumb.png"
     }
   ]
 }
