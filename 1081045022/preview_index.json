@@ -1,7 +1,7 @@
 {
   "qq_number": "3293895773",
   "group_number": "1081045022",
-  "updated_at": "2026-07-12T06:42:13+00:00",
+  "updated_at": "2026-12-19T07:31:17+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -128,6 +128,13 @@
       "file": "一见钟情的原因_苹果融.bdi",
       "thumb": "一见钟情的原因_苹果融.bdi_py_26_light_thumb.png",
       "full": "一见钟情的原因_苹果融.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "歯磨き計画_安卓彩.bds",
+      "thumb": "歯磨き計画_安卓彩.bds_py_26_light_thumb.png",
+      "full": "歯磨き計画_安卓彩.bds_py_26_light_thumb.png",
+      "file_id": "513bca2b6c83578b8530c24dd01fd05f"
     }
   ]
 }
